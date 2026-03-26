@@ -1,14 +1,17 @@
 from __future__ import annotations
+
 import os
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable, TypeVar
+from typing import TypeVar
+
 from dotenv import load_dotenv
 
 T = TypeVar("T")
 ENV_PATH = Path(__file__).resolve().parents[2] / ".env"
 load_dotenv(ENV_PATH)
 
-def _get_setting(name: str, default: T, parser: Callable[[str], T]) -> T:
+def _get_setting[T](name: str, default: T, parser: Callable[[str], T]) -> T:
     value = os.getenv(name)
     if value is None or not value.strip():
         return default

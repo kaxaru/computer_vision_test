@@ -1,16 +1,18 @@
 from __future__ import annotations
 
-from collections import deque
 import math
 import os
-from statistics import median
+from collections import deque
 from dataclasses import dataclass, field
 from pathlib import Path
+from statistics import median
 from typing import Any, Protocol
 
 import cv2
 from numpy.typing import NDArray
+
 from ..core.logger import logger
+
 
 @dataclass(frozen=True)
 class DetectedPerson:

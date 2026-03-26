@@ -14,6 +14,7 @@ from .event_builder import TableEventBuilder
 from .highlighting import TransitionHighlighter
 from .rendering import FrameOverlayRenderer, OverlayStyle
 
+
 @dataclass(frozen=True)
 class FrameProcessingResult:
     frame: NDArray

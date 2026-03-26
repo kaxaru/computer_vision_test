@@ -1,15 +1,15 @@
 from __future__ import annotations
 
 import argparse
+from collections.abc import Sequence
 from pathlib import Path
-from typing import Sequence
 
 import cv2
-from loguru import logger
-
 from dodo_app.errors import VideoOpenError
 from dodo_app.logger import configure_logging
 from dodo_app.video import open_video_capture, read_video_metadata
+from loguru import logger
+
 
 def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(

@@ -8,6 +8,7 @@ from ..core.config import AppConfig, TableRoi
 from ..core.logger import logger
 from ..ingestion.video import VideoMetadata
 
+
 def log_processing_started(config: AppConfig, metadata: VideoMetadata) -> None:
     logger.info(
         "Processing started: input={} output={} fps={:.2f} size={}x{} frames={}",
