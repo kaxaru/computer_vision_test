@@ -1,0 +1,45 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local config and runtime artifacts
+.env
+.yolo_config/
+out/
+report/
+*.log
+
+# Local input videos
+data/*.mp4
+data/*.avi
+data/*.mov
+data/*.mkv
+data/*.webm
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+plan.md
+test.md
+
